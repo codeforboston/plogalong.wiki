@@ -7,7 +7,7 @@
 * Read through the [Plogalong Pitch Deck](https://www.dropbox.com/s/o7itr1wh1z4mfm4/Plogalong-Pitch.pdf?dl=0)
 * Review the [Plogalong Website](https://www.plogalong.com)
 * Spend 10-15 minutes going through the [Plogalong Prototype](https://marvelapp.com/96b0bd4/screen/45975217)
-* Review the [Plogalong Spec]
+* Review the [Plogalong Spec] (https://www.dropbox.com/s/hyjnk8hflqimsbs/Plogalong-Spec.pdf?dl=0)
 
 
 Project Leads: Direct dev questions to Brian S. / UX questions to Eva K. 
