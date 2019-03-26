@@ -8,6 +8,7 @@
 * Review the [Plogalong Website](https://www.plogalong.com)
 * Spend 10-15 minutes going through the [Plogalong Prototype](https://marvelapp.com/96b0bd4/screen/45975217)
 * Review the [Plogalong Spec] (https://www.dropbox.com/s/hyjnk8hflqimsbs/Plogalong-Spec.pdf?dl=0)
+* (Optional) Review [Plogging Survey Results] (https://data.surveygizmo.com/r/468248_5bd753c5c85b46.39149904)
 
 
 Project Leads: Direct dev questions to Brian S. / UX questions to Eva K. 
