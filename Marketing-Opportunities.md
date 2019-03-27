@@ -5,10 +5,10 @@
 * [Franklin Park Coalition](https://www.linkedin.com/in/jannacohenrosenthal)
 * [Spark Boston (Millenials/Youth)](https://www.boston.gov/departments/neighborhood-services/spark-boston) (@SPARKboston, @biggie_mahls)
 * [Emerald Necklace Conservancy](https://www.emeraldnecklace.org/)
-* [Moakley Park Vision Plan] (https://www.boston.gov/departments/parks-and-recreation/moakley-park-vision-plan)
+* [Moakley Park Vision Plan](https://www.boston.gov/departments/parks-and-recreation/moakley-park-vision-plan)
 * [MAYOR'S YOUTH COUNCIL](https://www.boston.gov/departments/youth-engagement-and-employment/mayors-youth-council)
 * [Youth Lead the Change](https://www.boston.gov/departments/youth-engagement-and-employment/youth-lead-change)
-* [Awesome Foundation] (https://www.awesomefoundation.org/en) - small grants
+* [Awesome Foundation](https://www.awesomefoundation.org/en) - small grants
 
 Events to target:
 
