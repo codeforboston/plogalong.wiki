@@ -2,7 +2,7 @@
 * Boston New Urban Mechanics: tuned into local events and initiatives related to environment; willing to share with people interested in testing the app
 * [Greenovate Boston](http://www.greenovateboston.org)
 * [Love Your Block](https://www.boston.gov/civic-engagement/love-your-block) 
-* [Franklin Park Coalition] (https://www.linkedin.com/in/jannacohenrosenthal)
+* [Franklin Park Coalition](https://www.linkedin.com/in/jannacohenrosenthal)
 * [Spark Boston (Millenials/Youth)](https://www.boston.gov/departments/neighborhood-services/spark-boston) (@SPARKboston, @biggie_mahls)
 * [Emerald Necklace Conservancy](https://www.emeraldnecklace.org/)
 * [Moakley Park Vision Plan] (https://www.boston.gov/departments/parks-and-recreation/moakley-park-vision-plan)
