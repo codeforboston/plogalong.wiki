@@ -12,4 +12,4 @@
 * (Optional) Review [Plogalong Usability Testing Results] (https://airtable.com/shrJS23t7OPudVXUF/tblvrFA4U02WvVJYO/viwR57eZmp812XcEt?blocks=hide)
 
 
-Project Leads: Direct dev questions to Brian S. / UX questions to Eva K. 
+Project Leads: Direct dev questions to Brian S. / UX questions to [Eva Kaniasty](mailto:contact@plogalong.com) [Slipper Studios](http://www.slipperstudios.com)
