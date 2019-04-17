@@ -9,6 +9,7 @@
 * [MAYOR'S YOUTH COUNCIL](https://www.boston.gov/departments/youth-engagement-and-employment/mayors-youth-council)
 * [Youth Lead the Change](https://www.boston.gov/departments/youth-engagement-and-employment/youth-lead-change)
 * [Awesome Foundation](https://www.awesomefoundation.org/en) - small grants
+* [Mayor of Malden is a TrashTag Pro](https://www.reddit.com/r/boston/comments/ba6e3r/mayor_of_malden_is_a_trashtag_pro/?utm_source=share&utm_medium=web2x&depth=2)
 
 Events to target:
 
