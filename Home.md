@@ -9,7 +9,7 @@
 * Spend 10-15 minutes going through the [Plogalong Prototype](https://marvelapp.com/96b0bd4/screen/45975217)
 * Review the [Plogalong Spec] (https://www.dropbox.com/s/hyjnk8hflqimsbs/Plogalong-Spec.pdf?dl=0)
 * (Optional) Review [Plogging Survey Results] (https://data.surveygizmo.com/r/468248_5bd753c5c85b46.39149904)
+* (Optional) Watch a [UserBob video] (https://www.dropbox.com/sh/ghvgtymycro0wmv/AADieY7wNJbtJlDvW7Z_Uq-Fa?dl=0)
 * (Optional) Review [Plogalong Usability Testing Results] (https://airtable.com/shrJS23t7OPudVXUF/tblvrFA4U02WvVJYO/viwR57eZmp812XcEt?blocks=hide)
-
 
 Project Leads: Direct dev questions to Brian S. / UX questions to [Eva Kaniasty](mailto:contact@plogalong.com) (UX Consultant at [Slipper Studios](http://www.slipperstudios.com))
