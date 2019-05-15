@@ -1,6 +1,6 @@
 
 * Boston New Urban Mechanics: tuned into local events and initiatives related to environment; willing to share with people interested in testing the app
-* [Bicycle Benefit Model] (https://www.bicyclebenefits.org)
+* [Bicycle Benefit Model](https://www.bicyclebenefits.org)
 * [Greenovate Boston](http://www.greenovateboston.org)
 * [Love Your Block](https://www.boston.gov/civic-engagement/love-your-block) 
 * [Franklin Park Coalition](https://www.linkedin.com/in/jannacohenrosenthal)
