@@ -9,5 +9,5 @@ _Tuesday, July 19, 2019_
 Actionables:\
 Steve to look into Firebase Cloud Storage process and API\
 Brian to integrate Liz's intro scenes\
-Ben to take a look at Firebase Auth\
+Ben to take a look at Firebase Auth
 
