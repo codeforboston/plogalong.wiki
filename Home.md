@@ -1,6 +1,6 @@
 # Plogalong Orientation/Onboarding:
 
-* Complete the [Plogalong Interest Form](https://docs.google.com/forms/d/1OV6wjomrINDiHevefnNn5TI2jiVuWVNtxpC-Rtr_KWg/edit?edit_requested=true#responses)
+* Complete the [Plogalong Interest Form](https://airtable.com/shrdI5rnjMQEhVfmJ)
 * Join the [Plogalong channel](https://slack.com/app_redirect?channel=CDQDBALUR) on Slack (request invite [here](https://communityinviter.com/apps/cfb-public/code-for-boston))
 * Attend Tuesday [Hack Night](https://www.meetup.com/Code-for-Boston/)
 * Use the [Github Project Readme](https://github.com/codeforboston/plogalong/blob/master/README.md) for dev onboarding.
