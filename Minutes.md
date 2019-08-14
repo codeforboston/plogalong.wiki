@@ -6,7 +6,7 @@ _Tuesday, August 13, 2019_
 
 - Merged in pr #55, (upgrades to Expo 34)
 
-- Update README.md with instructions on how to keep Expo and node_modules up to date
+- Updated README.md with instructions on how to keep Expo and node_modules up to date
 
 To Do:\
 Review pr #56
