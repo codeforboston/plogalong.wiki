@@ -1,3 +1,18 @@
+_Tuesday, August 13, 2019_
+
+- Quickly discussed possible work-around for OpenWeather API limits
+
+- Merged in pr #57, improves on issue #14 (presents "invite" modal from the "more" tab) 
+
+- Merged in pr #55, (upgrades to Expo 34)
+
+- Update README.md with instructions on how to keep Expo and node_modules up to date
+
+To Do:\
+Review pr #56
+
+
+
 _Tuesday, August 6, 2019_
 
 - Updated README.md to hopefully facilitate on-boarding of new team members
