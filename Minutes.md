@@ -1,3 +1,15 @@
+_Tuesday, August 27, 2019_
+
+- Firebase seminar
+
+- Merged in pr #56 (adds email authentication functionality)
+
+To Do:\
+Add Firebase UID to plogs\
+Create Users collection in database
+
+
+
 _Tuesday, August 13, 2019_
 
 - Quickly discussed possible work-around for OpenWeather API limits
