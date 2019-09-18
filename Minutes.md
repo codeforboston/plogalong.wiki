@@ -1,3 +1,12 @@
+_Tuesday, September 17, 2019_
+
+- Discussed some new updates to UI based on user testing/feedback
+
+- Discussed weather widget implementation
+
+- Updated README.md
+
+
 _Tuesday, August 27, 2019_
 
 - Firebase seminar
