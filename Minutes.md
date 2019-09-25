@@ -1,3 +1,10 @@
+_Tuesday, September 24, 2019_
+
+- Brian updated code to fix issue with camera roll permissions
+
+- Brian started adding the start timer
+
+
 _Tuesday, September 17, 2019_
 
 - Discussed some new updates to UI based on user testing/feedback
