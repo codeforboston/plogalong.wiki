@@ -1,8 +1,19 @@
+_Tuesday, October 15, 2019_ 
+
+- Added photo loading ability
+
+- Added intro screens to display on login
+
+- Added Firebase rules for accessing data
+
+
+
 _Tuesday, September 24, 2019_
 
 - Brian updated code to fix issue with camera roll permissions
 
 - Brian started adding the start timer
+
 
 
 _Tuesday, September 17, 2019_
