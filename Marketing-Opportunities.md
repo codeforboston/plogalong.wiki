@@ -18,3 +18,5 @@ Events to target:
 * September 22nd, 2019
 http://www.greenovateboston.org/motherbrook_urban_wild_clean_up_event
 * Love Your Block 2020
+* [Weed Warriors] (https://www.montgomeryparks.org/caring-for-our-parks/natural-spaces/weed-warriors/)
+
