@@ -1,3 +1,9 @@
+_Tuesday, November 5, 2019_
+
+- Updated settings in Firestore to allow anon users
+
+- Started working on moving sign in screen
+
 _Tuesday, October 15, 2019_ 
 
 - Added photo loading ability
