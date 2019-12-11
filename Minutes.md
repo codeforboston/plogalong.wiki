@@ -1,3 +1,16 @@
+_Tuesday, December 10, 2019_
+
+- Discussed demo, achievement structure/storage
+
+- Got simulator to work on Patrick's computer
+
+- Worked on Profile UI
+
+To Do:\
+Check back in with Val re: progress on achievement display\
+Review bugs for demo night (intro screen, dismissing login, camera)
+
+
 _Tuesday, November 12, 2019_
 
 - Continued work on Login at UI Load
