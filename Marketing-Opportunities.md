@@ -20,3 +20,11 @@ http://www.greenovateboston.org/motherbrook_urban_wild_clean_up_event
 * Love Your Block 2020
 * [Weed Warriors] (https://www.montgomeryparks.org/caring-for-our-parks/natural-spaces/weed-warriors/)
 
+
+Famous Ploggers:
+
+Dukakis
+David Sedaris - https://www.newyorker.com/magazine/2014/06/30/stepping-out-3
+
+
+
